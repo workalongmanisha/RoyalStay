@@ -1,0 +1,189 @@
+[
+  {
+    "city": "Jaipur",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200",
+    "months": [
+      { "month": "January", "price": "₹8,500 - ₹11,000" },
+      { "month": "February", "price": "₹9,000 - ₹12,500" },
+      { "month": "March", "price": "₹8,000 - ₹11,500" },
+      { "month": "April", "price": "₹7,500 - ₹10,500" },
+      { "month": "May", "price": "₹7,000 - ₹10,000" },
+      { "month": "June", "price": "₹7,500 - ₹10,500" },
+      { "month": "July", "price": "₹8,000 - ₹11,000" },
+      { "month": "August", "price": "₹8,500 - ₹11,500" },
+      { "month": "September", "price": "₹7,500 - ₹10,000" },
+      { "month": "October", "price": "₹10,000 - ₹14,000" },
+      { "month": "November", "price": "₹11,500 - ₹16,000" },
+      { "month": "December", "price": "₹13,000 - ₹18,000" }
+    ]
+  },
+
+  {
+    "city": "Udaipur",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200",
+    "months": [
+      { "month": "January", "price": "₹9,500 - ₹13,000" },
+      { "month": "February", "price": "₹10,000 - ₹14,000" },
+      { "month": "March", "price": "₹9,000 - ₹13,500" },
+      { "month": "April", "price": "₹8,500 - ₹12,500" },
+      { "month": "May", "price": "₹8,000 - ₹12,000" },
+      { "month": "June", "price": "₹8,500 - ₹12,500" },
+      { "month": "July", "price": "₹9,000 - ₹13,000" },
+      { "month": "August", "price": "₹9,500 - ₹13,500" },
+      { "month": "September", "price": "₹8,500 - ₹12,000" },
+      { "month": "October", "price": "₹11,000 - ₹15,000" },
+      { "month": "November", "price": "₹12,500 - ₹17,000" },
+      { "month": "December", "price": "₹14,000 - ₹20,000" }
+    ]
+  },
+
+  {
+    "city": "Delhi",
+    "image": "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=1200",
+    "months": [
+      { "month": "January", "price": "₹7,500 - ₹10,500" },
+      { "month": "February", "price": "₹8,000 - ₹11,000" },
+      { "month": "March", "price": "₹8,500 - ₹12,000" },
+      { "month": "April", "price": "₹9,000 - ₹12,500" },
+      { "month": "May", "price": "₹9,500 - ₹13,000" },
+      { "month": "June", "price": "₹9,000 - ₹12,500" },
+      { "month": "July", "price": "₹8,500 - ₹12,000" },
+      { "month": "August", "price": "₹8,000 - ₹11,500" },
+      { "month": "September", "price": "₹8,500 - ₹12,000" },
+      { "month": "October", "price": "₹10,000 - ₹14,000" },
+      { "month": "November", "price": "₹11,000 - ₹15,500" },
+      { "month": "December", "price": "₹12,000 - ₹17,000" }
+    ]
+  },
+
+  {
+    "city": "Mumbai",
+    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200",
+    "months": [
+      { "month": "January", "price": "₹10,000 - ₹14,000" },
+      { "month": "February", "price": "₹10,500 - ₹15,000" },
+      { "month": "March", "price": "₹11,000 - ₹16,000" },
+      { "month": "April", "price": "₹11,500 - ₹16,500" },
+      { "month": "May", "price": "₹12,000 - ₹17,000" },
+      { "month": "June", "price": "₹11,000 - ₹16,000" },
+      { "month": "July", "price": "₹10,500 - ₹15,500" },
+      { "month": "August", "price": "₹10,000 - ₹15,000" },
+      { "month": "September", "price": "₹10,500 - ₹15,500" },
+      { "month": "October", "price": "₹12,500 - ₹18,000" },
+      { "month": "November", "price": "₹13,500 - ₹19,000" },
+      { "month": "December", "price": "₹15,000 - ₹22,000" }
+    ]
+  },
+    {
+    "city": "Goa",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200",
+    "months": [
+      { "month": "January", "price": "₹12,000 - ₹18,000" },
+      { "month": "February", "price": "₹11,500 - ₹17,000" },
+      { "month": "March", "price": "₹10,500 - ₹16,000" },
+      { "month": "April", "price": "₹9,500 - ₹15,000" },
+      { "month": "May", "price": "₹9,000 - ₹14,000" },
+      { "month": "June", "price": "₹8,500 - ₹13,000" },
+      { "month": "July", "price": "₹8,000 - ₹12,500" },
+      { "month": "August", "price": "₹8,500 - ₹13,000" },
+      { "month": "September", "price": "₹9,000 - ₹13,500" },
+      { "month": "October", "price": "₹11,500 - ₹17,000" },
+      { "month": "November", "price": "₹13,000 - ₹20,000" },
+      { "month": "December", "price": "₹16,000 - ₹25,000" }
+    ]
+  },
+
+  {
+    "city": "Manali",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200",
+    "months": [
+      { "month": "January", "price": "₹9,500 - ₹14,000" },
+      { "month": "February", "price": "₹10,000 - ₹15,000" },
+      { "month": "March", "price": "₹8,500 - ₹13,000" },
+      { "month": "April", "price": "₹8,000 - ₹12,500" },
+      { "month": "May", "price": "₹9,000 - ₹14,500" },
+      { "month": "June", "price": "₹11,000 - ₹17,000" },
+      { "month": "July", "price": "₹8,500 - ₹13,500" },
+      { "month": "August", "price": "₹8,000 - ₹12,500" },
+      { "month": "September", "price": "₹7,500 - ₹12,000" },
+      { "month": "October", "price": "₹9,500 - ₹14,500" },
+      { "month": "November", "price": "₹10,500 - ₹16,000" },
+      { "month": "December", "price": "₹13,000 - ₹20,000" }
+    ]
+  },
+
+  {
+    "city": "Shimla",
+    "image": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=1200",
+    "months": [
+      { "month": "January", "price": "₹8,500 - ₹13,000" },
+      { "month": "February", "price": "₹9,000 - ₹14,000" },
+      { "month": "March", "price": "₹8,000 - ₹12,500" },
+      { "month": "April", "price": "₹7,500 - ₹12,000" },
+      { "month": "May", "price": "₹9,000 - ₹14,500" },
+      { "month": "June", "price": "₹10,500 - ₹16,500" },
+      { "month": "July", "price": "₹8,500 - ₹13,500" },
+      { "month": "August", "price": "₹8,000 - ₹13,000" },
+      { "month": "September", "price": "₹7,500 - ₹12,000" },
+      { "month": "October", "price": "₹9,000 - ₹14,000" },
+      { "month": "November", "price": "₹10,000 - ₹15,500" },
+      { "month": "December", "price": "₹12,500 - ₹19,000" }
+    ]
+  },
+
+  {
+    "city": "Bengaluru",
+    "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200",
+    "months": [
+      { "month": "January", "price": "₹7,500 - ₹11,000" },
+      { "month": "February", "price": "₹8,000 - ₹11,500" },
+      { "month": "March", "price": "₹8,500 - ₹12,000" },
+      { "month": "April", "price": "₹9,000 - ₹13,000" },
+      { "month": "May", "price": "₹9,500 - ₹13,500" },
+      { "month": "June", "price": "₹9,000 - ₹13,000" },
+      { "month": "July", "price": "₹8,500 - ₹12,500" },
+      { "month": "August", "price": "₹8,000 - ₹12,000" },
+      { "month": "September", "price": "₹8,500 - ₹12,500" },
+      { "month": "October", "price": "₹9,500 - ₹14,000" },
+      { "month": "November", "price": "₹10,500 - ₹15,000" },
+      { "month": "December", "price": "₹11,500 - ₹16,500" }
+    ]
+  },
+    {
+    "city": "Hyderabad",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200",
+    "months": [
+      { "month": "January", "price": "₹8,000 - ₹12,000" },
+      { "month": "February", "price": "₹8,500 - ₹12,500" },
+      { "month": "March", "price": "₹9,000 - ₹13,000" },
+      { "month": "April", "price": "₹9,500 - ₹13,500" },
+      { "month": "May", "price": "₹10,000 - ₹14,000" },
+      { "month": "June", "price": "₹9,500 - ₹13,500" },
+      { "month": "July", "price": "₹9,000 - ₹13,000" },
+      { "month": "August", "price": "₹8,500 - ₹12,500" },
+      { "month": "September", "price": "₹9,000 - ₹13,000" },
+      { "month": "October", "price": "₹10,000 - ₹14,500" },
+      { "month": "November", "price": "₹11,000 - ₹15,500" },
+      { "month": "December", "price": "₹12,500 - ₹17,500" }
+    ]
+  },
+
+  {
+    "city": "Chennai",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200",
+    "months": [
+      { "month": "January", "price": "₹7,500 - ₹11,500" },
+      { "month": "February", "price": "₹8,000 - ₹12,000" },
+      { "month": "March", "price": "₹8,500 - ₹12,500" },
+      { "month": "April", "price": "₹9,000 - ₹13,000" },
+      { "month": "May", "price": "₹9,500 - ₹13,500" },
+      { "month": "June", "price": "₹9,000 - ₹13,000" },
+      { "month": "July", "price": "₹8,500 - ₹12,500" },
+      { "month": "August", "price": "₹8,000 - ₹12,000" },
+      { "month": "September", "price": "₹8,500 - ₹12,500" },
+      { "month": "October", "price": "₹9,500 - ₹14,000" },
+      { "month": "November", "price": "₹10,500 - ₹15,000" },
+      { "month": "December", "price": "₹11,500 - ₹16,500" }
+    ]
+  }
+]

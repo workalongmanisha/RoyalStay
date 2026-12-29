@@ -1,0 +1,77 @@
+.cityTabs{
+    background:#fff;
+    margin-bottom:20px;
+}
+
+.cityTabs button{
+    flex:1;
+    min-width:0;
+    padding:12px 8px;
+    border:none;
+    border-radius:0;
+    background:transparent;
+    color:#333;
+    font-size:13px;
+    font-weight:600;
+    cursor:pointer;
+    border-bottom:3px solid transparent;
+    transition:.3s;
+}
+
+.cityTabs button:hover{
+    color:#2563eb;
+}
+
+.cityTabs button.active{
+    color:#2563eb;
+    background:transparent;
+    border-bottom:3px solid #2563eb;
+}
+.bestTime{
+    padding:80px 8%;
+    background:#f7f9fc;
+}
+.bestTime h2{
+    text-align:center;
+    font-size:48px;
+    color:#1E3A8A;
+    margin-bottom:40px;
+    font-weight:700;
+}
+.bestTimeCard{
+    display:grid;
+    grid-template-columns:45% 55%;
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+.leftImage img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+} 
+
+.rightData{
+    height:360px;
+    overflow-y:auto;
+}
+
+.monthRow{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 24px;
+    border-bottom:1px solid #ececec;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.monthRow:hover{
+    background:#f6f8fb;
+}
+
+.monthRow strong{
+    color:#111;
+    font-weight:700;
+}

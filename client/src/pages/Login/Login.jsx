@@ -1,0 +1,106 @@
+import { Link, useNavigate } from "react-router-dom";
+import { useState } from "react";
+
+function Login() {
+  const navigate = useNavigate();
+
+  const [user, setUser] = useState({
+    email: "",
+    password: "",
+  });
+
+  const handleChange = (e) => {
+    setUser({
+      ...user,
+      [e.target.name]: e.target.value,
+    });
+  };
+
+const handleLogin = (e) => {
+  e.preventDefault();
+
+  const savedUser = JSON.parse(localStorage.getItem("user"));
+
+  if (
+    savedUser &&
+    savedUser.email === user.email &&
+    savedUser.password === user.password
+  ) {
+    alert("Login Successful ✅");
+    navigate("/");
+  } else {
+    alert("Invalid Email or Password ❌");
+  }
+};
+
+  return (
+    <div
+      style={{
+        maxWidth: "450px",
+        margin: "50px auto",
+        background: "#fff",
+        padding: "30px",
+        borderRadius: "15px",
+        boxShadow: "0 5px 15px rgba(0,0,0,.2)",
+      }}
+    >
+      <h1 style={{ textAlign: "center" }}>Login</h1>
+
+      <form onSubmit={handleLogin}>
+        <input
+          type="email"
+          name="email"
+          placeholder="Email"
+          value={user.email}
+          onChange={handleChange}
+          required
+          style={inputStyle}
+        />
+
+        <input
+          type="password"
+          name="password"
+          placeholder="Password"
+          value={user.password}
+          onChange={handleChange}
+          required
+          style={inputStyle}
+        />
+
+        <button
+          type="submit"
+          style={buttonStyle}
+        >
+          Login
+        </button>
+      </form>
+
+      <p style={{ textAlign: "center", marginTop: "20px" }}>
+        Don't have an account?{" "}
+        <Link to="/register">Register</Link>
+      </p>
+    </div>
+  );
+}
+
+const inputStyle = {
+  width: "100%",
+  padding: "12px",
+  margin: "10px 0",
+  border: "1px solid #ccc",
+  borderRadius: "8px",
+};
+
+const buttonStyle = {
+  width: "100%",
+  padding: "14px",
+  marginTop: "20px",
+  background: "#2563eb",
+  color: "#fff",
+  border: "none",
+  borderRadius: "8px",
+  cursor: "pointer",
+  fontSize: "16px",
+};
+
+export default Login;

@@ -1,0 +1,63 @@
+.booking-container{
+    width:700px;
+    margin:50px auto;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.booking-title{
+    text-align:center;
+    color:#1e40af;
+    font-size:42px;
+    margin-bottom:35px;
+    font-weight:700;
+}
+
+.booking-input{
+    width:100%;
+    padding:15px;
+    margin:12px 0;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+    background:#fff;
+}
+
+.booking-input:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,.25);
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:600;
+    color:#374151;
+}
+
+.booking-btn{
+    width:100%;
+    padding:16px;
+    margin-top:25px;
+    background:linear-gradient(90deg,#2563eb,#1d4ed8);
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.booking-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(37,99,235,.35);
+}
+
+.booking-btn:active{
+    transform:scale(.98);
+}

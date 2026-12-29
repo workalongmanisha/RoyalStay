@@ -1,0 +1,93 @@
+.my-bookings{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    padding:70px 20px;
+}
+
+.booking-container{
+    max-width:950px;
+    margin:auto;
+}
+
+.booking-title{
+    text-align:center;
+    color:#fff;
+    font-size:50px;
+    margin-bottom:45px;
+    font-weight:700;
+}
+
+.booking-card{
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    transition:.3s;
+}
+
+.booking-card:hover{
+    transform:translateY(-8px);
+}
+
+.booking-left h2{
+    color:#1e3a8a;
+    font-size:30px;
+    margin-bottom:18px;
+}
+
+.booking-left p{
+    margin:12px 0;
+    font-size:18px;
+    color:#555;
+}
+
+.status{
+    display:inline-block;
+    margin-top:18px;
+    background:#dcfce7;
+    color:#15803d;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.booking-right{
+    text-align:center;
+}
+
+.invoice-btn{
+    margin-top:25px;
+    padding:14px 35px;
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.invoice-btn:hover{
+    background:#1d4ed8;
+}
+
+@media(max-width:768px){
+
+.booking-card{
+flex-direction:column;
+gap:30px;
+text-align:center;
+}
+
+.booking-title{
+font-size:36px;
+}
+
+.booking-left h2{
+font-size:24px;
+}
+
+}

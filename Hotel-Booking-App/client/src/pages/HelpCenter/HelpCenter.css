@@ -1,0 +1,32 @@
+.page{
+    padding:80px 8%;
+    min-height:100vh;
+    background:#f5f7fb;
+}
+
+.page h1{
+    text-align:center;
+    color:#1E3A8A;
+    font-size:45px;
+    margin-bottom:40px;
+}
+
+.box{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.box h3{
+    color:#2563eb;
+    margin:25px 0 15px;
+}
+
+.box p,
+.box li{
+    line-height:1.8;
+    color:#555;
+}

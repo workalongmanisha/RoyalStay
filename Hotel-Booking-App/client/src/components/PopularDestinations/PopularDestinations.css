@@ -1,0 +1,92 @@
+.destinations{
+    padding:80px 8%;
+    background:#fff;
+}
+
+.destinations h2{
+    text-align:center;
+    font-size:42px;
+    color:#1E3A8A;
+    margin-bottom:10px;
+}
+
+.destinations p{
+    text-align:center;
+    color:#666;
+    margin-bottom:40px;
+}
+
+/* ROW */
+
+.destinationRow{
+    display:flex;
+    gap:25px;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+    scrollbar-width:none;
+    margin-bottom:35px;
+}
+
+.destinationRow::-webkit-scrollbar{
+    display:none;
+}
+
+/* CARD */
+
+.destinationCard{
+    min-width:200px;
+    height:200px;
+    border-radius:20px;
+    overflow:hidden;
+    position:relative;
+    flex-shrink:0;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.destinationCard img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.destinationCard:hover img{
+    transform:scale(1.08);
+}
+
+.destination-overlay{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    padding:25px;
+    background:linear-gradient(transparent,rgba(0,0,0,.9));
+    color:white;
+}
+
+.destination-overlay h3{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.destination-overlay p{
+    color:white;
+    text-align:left;
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+.destination-overlay button{
+    padding:12px 28px;
+    border:none;
+    border-radius:30px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+}
+
+.destination-overlay button:hover{
+    background:#1d4ed8;
+}

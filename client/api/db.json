@@ -1,0 +1,2036 @@
+{
+  "hotels": [
+    {
+      "id": "1",
+      "name": "Rambagh Palace",
+      "city": "Jaipur",
+      "location": "Bhawani Singh Road",
+      "price": 42000,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "description": "Luxury heritage palace managed by Taj Hotels.",
+      "amenities": [
+        "Free WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Parking"
+      ],
+      "roomType": "Palace Room",
+      "availableRooms": 15,
+      "contactEmail": "reservations.rambagh@tajhotels.com",
+      "contactPhone": "+91-141-2385700",
+      "website": "https://www.tajhotels.com"
+    },
+    {
+      "id": "2",
+      "name": "ITC Rajputana",
+      "city": "Jaipur",
+      "location": "Palace Road",
+      "price": 8500,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "description": "Premium luxury hotel in the heart of Jaipur.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Pool",
+        "Gym",
+        "Restaurant"
+      ],
+      "roomType": "Executive Club",
+      "availableRooms": 22,
+      "contactEmail": "reservations@itchotels.in",
+      "contactPhone": "+91-141-5100100",
+      "website": "https://www.itchotels.com"
+    },
+    {
+      "id": "3",
+      "name": "Jaipur Marriott Hotel",
+      "city": "Jaipur",
+      "location": "Ashram Marg",
+      "price": 7600,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800",
+      "description": "5-star Marriott hotel near Jaipur Airport.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Bar",
+        "Spa",
+        "Parking"
+      ],
+      "roomType": "Deluxe",
+      "availableRooms": 30,
+      "contactEmail": "jaipur.marriott@marriott.com",
+      "contactPhone": "+91-141-4567777",
+      "website": "https://www.marriott.com"
+    },
+    {
+      "id": "4",
+      "name": "Trident Jaipur",
+      "city": "Jaipur",
+      "location": "Amber Fort Road",
+      "price": 6800,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800",
+      "description": "Beautiful hotel overlooking Mansagar Lake.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Restaurant",
+        "Gym",
+        "Parking"
+      ],
+      "roomType": "Deluxe Garden View",
+      "availableRooms": 18,
+      "contactEmail": "reservations@tridenthotels.com",
+      "contactPhone": "+91-141-2670101",
+      "website": "https://www.tridenthotels.com"
+    },
+    {
+      "id": "5",
+      "name": "Holiday Inn Jaipur City Centre",
+      "city": "Jaipur",
+      "location": "Commercial Complex",
+      "price": 5200,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800",
+      "description": "Modern hotel with premium business facilities.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Restaurant",
+        "Gym",
+        "Parking"
+      ],
+      "roomType": "Standard",
+      "availableRooms": 25,
+      "contactEmail": "reservations@holidayinn.com",
+      "contactPhone": "+91-141-4222444",
+      "website": "https://www.ihg.com"
+    },
+    {
+      "id": "6",
+      "name": "Taj Lake Palace",
+      "city": "Udaipur",
+      "location": "Lake Pichola",
+      "price": 48000,
+      "rating": 5,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800",
+      "description": "Iconic luxury palace floating on Lake Pichola.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Pool",
+        "Restaurant",
+        "Boat Ride"
+      ],
+      "roomType": "Luxury Suite",
+      "availableRooms": 12,
+      "contactEmail": "lakepalace@tajhotels.com",
+      "contactPhone": "+91-294-2428800",
+      "website": "https://www.tajhotels.com"
+    },
+    {
+      "id": "7",
+      "name": "The Oberoi Udaivilas",
+      "city": "Udaipur",
+      "location": "Haridasji Ki Magri",
+      "price": 52000,
+      "rating": 5,
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800",
+      "description": "Award-winning luxury resort overlooking Lake Pichola.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Pool",
+        "Restaurant",
+        "Private Dining"
+      ],
+      "roomType": "Premier Room",
+      "availableRooms": 10,
+      "contactEmail": "reservations@oberoihotels.com",
+      "contactPhone": "+91-294-2433300",
+      "website": "https://www.oberoihotels.com"
+    },
+    {
+      "id": "8",
+      "name": "Trident Udaipur",
+      "city": "Udaipur",
+      "location": "Lake Pichola",
+      "price": 7100,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800",
+      "description": "Luxury lakeside resort with scenic gardens.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Gym",
+        "Restaurant"
+      ],
+      "roomType": "Deluxe",
+      "availableRooms": 22,
+      "contactEmail": "udaipur@tridenthotels.com",
+      "contactPhone": "+91-294-2432200",
+      "website": "https://www.tridenthotels.com"
+    },
+    {
+      "id": "9",
+      "name": "Radisson Blu Udaipur Palace Resort & Spa",
+      "city": "Udaipur",
+      "location": "Badi Lake Road",
+      "price": 9300,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1455587734955-081b22074882?w=800",
+      "description": "Luxury resort with panoramic lake views.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Infinity Pool",
+        "Restaurant",
+        "Parking"
+      ],
+      "roomType": "Superior",
+      "availableRooms": 24,
+      "contactEmail": "reservations@radisson.com",
+      "contactPhone": "+91-294-6606000",
+      "website": "https://www.radissonhotels.com"
+    },
+    {
+      "id": "10",
+      "name": "Aurika Udaipur",
+      "city": "Udaipur",
+      "location": "Kala Rohi",
+      "price": 9800,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+      "description": "Luxury hilltop resort with premium amenities.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Kids Club"
+      ],
+      "roomType": "Deluxe",
+      "availableRooms": 20,
+      "contactEmail": "udaipur@aurikahotels.com",
+      "contactPhone": "+91-294-3511111",
+      "website": "https://www.aurikahotels.com"
+    },
+    {
+      "id": "11",
+      "name": "The Leela Palace New Delhi",
+      "city": "Delhi",
+      "location": "Diplomatic Enclave, Chanakyapuri",
+      "price": 18500,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8?w=800",
+      "description": "Luxury hotel in the heart of New Delhi.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Gym",
+        "Restaurant"
+      ],
+      "roomType": "Deluxe",
+      "availableRooms": 20,
+      "contactEmail": "reservations@theleela.com",
+      "contactPhone": "+91-11-39331234",
+      "website": "https://www.theleela.com"
+    },
+    {
+      "id": "12",
+      "name": "Taj Palace New Delhi",
+      "city": "Delhi",
+      "location": "Sardar Patel Marg",
+      "price": 15200,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1551776235-dde6d4829808?w=800",
+      "description": "Premium Taj luxury hotel.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Bar"
+      ],
+      "roomType": "Luxury Room",
+      "availableRooms": 25,
+      "contactEmail": "palace.delhi@tajhotels.com",
+      "contactPhone": "+91-11-26110202",
+      "website": "https://www.tajhotels.com"
+    },
+    {
+      "id": "13",
+      "name": "The Imperial New Delhi",
+      "city": "Delhi",
+      "location": "Janpath",
+      "price": 16500,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800",
+      "description": "Historic luxury hotel.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Pool",
+        "Gym",
+        "Restaurant"
+      ],
+      "roomType": "Heritage Room",
+      "availableRooms": 18,
+      "contactEmail": "reservations@theimperialindia.com",
+      "contactPhone": "+91-11-23341234",
+      "website": "https://www.theimperialindia.com"
+    },
+    {
+      "id": "14",
+      "name": "Shangri-La Eros New Delhi",
+      "city": "Delhi",
+      "location": "Connaught Place",
+      "price": 14900,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800",
+      "description": "Luxury hotel with city skyline view.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Parking"
+      ],
+      "roomType": "Executive",
+      "availableRooms": 24,
+      "contactEmail": "delhi@shangri-la.com",
+      "contactPhone": "+91-11-41191919",
+      "website": "https://www.shangri-la.com"
+    },
+    {
+      "id": "15",
+      "name": "The Oberoi New Delhi",
+      "city": "Delhi",
+      "location": "Dr Zakir Hussain Marg",
+      "price": 17800,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1570213489059-0aac6626cade?w=800",
+      "description": "Elegant luxury hotel overlooking Delhi Golf Club.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Gym",
+        "Restaurant"
+      ],
+      "roomType": "Premier Room",
+      "availableRooms": 16,
+      "contactEmail": "reservations.delhi@oberoihotels.com",
+      "contactPhone": "+91-11-24363030",
+      "website": "https://www.oberoihotels.com"
+    },
+    {
+      "id": "16",
+      "name": "The Taj Mahal Palace Mumbai",
+      "city": "Mumbai",
+      "location": "Colaba",
+      "price": 24500,
+      "rating": 5,
+      "image": "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800",
+      "description": "India's iconic luxury hotel overlooking Gateway of India.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Pool",
+        "Restaurant",
+        "Bar"
+      ],
+      "roomType": "Luxury Grande",
+      "availableRooms": 20,
+      "contactEmail": "tmh.mumbai@tajhotels.com",
+      "contactPhone": "+91-22-66653366",
+      "website": "https://www.tajhotels.com"
+    },
+    {
+      "id": "17",
+      "name": "Trident Nariman Point",
+      "city": "Mumbai",
+      "location": "Marine Drive",
+      "price": 13200,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1455587734955-081b22074882?w=800",
+      "description": "Luxury hotel with Arabian Sea views.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Gym",
+        "Spa",
+        "Restaurant"
+      ],
+      "roomType": "Deluxe Sea View",
+      "availableRooms": 30,
+      "contactEmail": "mumbai@tridenthotels.com",
+      "contactPhone": "+91-22-66326322",
+      "website": "https://www.tridenthotels.com"
+    },
+    {
+      "id": "18",
+      "name": "The Oberoi Mumbai",
+      "city": "Mumbai",
+      "location": "Nariman Point",
+      "price": 17600,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+      "description": "Luxury business hotel.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Pool",
+        "Restaurant",
+        "Gym"
+      ],
+      "roomType": "Premier Ocean View",
+      "availableRooms": 22,
+      "contactEmail": "mumbai@oberoihotels.com",
+      "contactPhone": "+91-22-66325757",
+      "website": "https://www.oberoihotels.com"
+    },
+    {
+      "id": "19",
+      "name": "ITC Maratha",
+      "city": "Mumbai",
+      "location": "Andheri East",
+      "price": 9800,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800",
+      "description": "Luxury hotel near Mumbai Airport.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Parking"
+      ],
+      "roomType": "Executive Club",
+      "availableRooms": 35,
+      "contactEmail": "reservations@itchotels.in",
+      "contactPhone": "+91-22-28303030",
+      "website": "https://www.itchotels.com"
+    },
+    {
+      "id": "20",
+      "name": "JW Marriott Mumbai Juhu",
+      "city": "Mumbai",
+      "location": "Juhu Beach",
+      "price": 16500,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800",
+      "description": "Luxury beachside hotel in Mumbai.",
+      "amenities": [
+        "WiFi",
+        "Beach Access",
+        "Spa",
+        "Pool",
+        "Restaurant"
+      ],
+      "roomType": "Executive Suite",
+      "availableRooms": 26,
+      "contactEmail": "mumbai.juhu@marriott.com",
+      "contactPhone": "+91-22-66933000",
+      "website": "https://www.marriott.com"
+    },
+    {
+      "id": "21",
+      "name": "Taj Fort Aguada Resort & Spa",
+      "city": "Goa",
+      "location": "Candolim",
+      "price": 18500,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800",
+      "description": "Luxury beachfront resort overlooking the Arabian Sea.",
+      "amenities": [
+        "Beach Access",
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Restaurant"
+      ],
+      "roomType": "Luxury Sea View",
+      "availableRooms": 18,
+      "contactEmail": "aguada@tajhotels.com",
+      "contactPhone": "+91-832-6645858",
+      "website": "https://www.tajhotels.com"
+    },
+    {
+      "id": "22",
+      "name": "Grand Hyatt Goa",
+      "city": "Goa",
+      "location": "Bambolim",
+      "price": 14800,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8?w=800",
+      "description": "Luxury resort with private bay views.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "Gym",
+        "WiFi",
+        "Restaurant"
+      ],
+      "roomType": "Deluxe Room",
+      "availableRooms": 25,
+      "contactEmail": "goa@hyatt.com",
+      "contactPhone": "+91-832-3011234",
+      "website": "https://www.hyatt.com"
+    },
+    {
+      "id": "23",
+      "name": "W Goa",
+      "city": "Goa",
+      "location": "Vagator",
+      "price": 19200,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "description": "Premium luxury lifestyle resort.",
+      "amenities": [
+        "Beach",
+        "Pool",
+        "Spa",
+        "Bar",
+        "WiFi"
+      ],
+      "roomType": "Wonderful Room",
+      "availableRooms": 20,
+      "contactEmail": "goa@whotels.com",
+      "contactPhone": "+91-832-6718888",
+      "website": "https://www.marriott.com"
+    },
+    {
+      "id": "24",
+      "name": "Planet Hollywood Goa",
+      "city": "Goa",
+      "location": "Utorda Beach",
+      "price": 9500,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800",
+      "description": "Luxury beach resort with modern rooms.",
+      "amenities": [
+        "Beach",
+        "WiFi",
+        "Restaurant",
+        "Pool",
+        "Gym"
+      ],
+      "roomType": "Superior Room",
+      "availableRooms": 28,
+      "contactEmail": "info@planethollywoodgoa.com",
+      "contactPhone": "+91-832-6749999",
+      "website": "https://www.planethollywoodhotels.com"
+    },
+    {
+      "id": "25",
+      "name": "Novotel Goa Resort & Spa",
+      "city": "Goa",
+      "location": "Candolim",
+      "price": 8700,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800",
+      "description": "Family-friendly luxury resort.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Kids Club",
+        "Restaurant"
+      ],
+      "roomType": "Executive Room",
+      "availableRooms": 35,
+      "contactEmail": "novotel@accor.com",
+      "contactPhone": "+91-832-7112424",
+      "website": "https://all.accor.com"
+    },
+    {
+      "id": "26",
+      "name": "The Himalayan",
+      "city": "Manali",
+      "location": "Hadimba Road",
+      "price": 11500,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800",
+      "description": "Castle-style luxury resort in Manali.",
+      "amenities": [
+        "Mountain View",
+        "WiFi",
+        "Restaurant",
+        "Spa",
+        "Parking"
+      ],
+      "roomType": "Luxury Cottage",
+      "availableRooms": 15,
+      "contactEmail": "info@thehimalayan.com",
+      "contactPhone": "+91-1902-250500",
+      "website": "https://www.thehimalayan.com"
+    },
+    {
+      "id": "27",
+      "name": "Span Resort & Spa",
+      "city": "Manali",
+      "location": "Kullu-Manali Highway",
+      "price": 9800,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+      "description": "Luxury riverside resort.",
+      "amenities": [
+        "Spa",
+        "Restaurant",
+        "River View",
+        "WiFi",
+        "Parking"
+      ],
+      "roomType": "Premium Room",
+      "availableRooms": 18,
+      "contactEmail": "reservations@spanresort.com",
+      "contactPhone": "+91-1902-280100",
+      "website": "https://www.spanresort.com"
+    },
+    {
+      "id": "28",
+      "name": "Apple Country Resort",
+      "city": "Manali",
+      "location": "Log Huts Area",
+      "price": 7600,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800",
+      "description": "Hilltop luxury resort with valley views.",
+      "amenities": [
+        "WiFi",
+        "Restaurant",
+        "Parking",
+        "Spa",
+        "Garden"
+      ],
+      "roomType": "Deluxe Room",
+      "availableRooms": 22,
+      "contactEmail": "info@applecountryresort.com",
+      "contactPhone": "+91-1902-253777",
+      "website": "https://www.applecountryresort.com"
+    },
+    {
+      "id": "29",
+      "name": "Snow Valley Resorts",
+      "city": "Manali",
+      "location": "Log Huts",
+      "price": 7200,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1455587734955-081b22074882?w=800",
+      "description": "Luxury stay with panoramic mountain views.",
+      "amenities": [
+        "WiFi",
+        "Restaurant",
+        "Parking",
+        "Garden",
+        "Room Service"
+      ],
+      "roomType": "Super Deluxe",
+      "availableRooms": 26,
+      "contactEmail": "info@snowvalleyresorts.com",
+      "contactPhone": "+91-1902-252888",
+      "website": "https://www.snowvalleyresorts.com"
+    },
+    {
+      "id": "30",
+      "name": "The Orchard Greens",
+      "city": "Manali",
+      "location": "Hadimba Temple Road",
+      "price": 6900,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "description": "Premium boutique hotel in Manali.",
+      "amenities": [
+        "WiFi",
+        "Restaurant",
+        "Parking",
+        "Mountain View",
+        "Room Service"
+      ],
+      "roomType": "Premium Deluxe",
+      "availableRooms": 24,
+      "contactEmail": "contact@theorchardgreens.com",
+      "contactPhone": "+91-1902-251515",
+      "website": "https://www.theorchardgreens.com"
+    },
+    {
+      "id": "31",
+      "name": "Wildflower Hall, An Oberoi Resort",
+      "city": "Shimla",
+      "location": "Chharabra",
+      "price": 28500,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800",
+      "description": "Luxury mountain resort with Himalayan views.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Pool",
+        "Restaurant",
+        "Mountain View"
+      ],
+      "roomType": "Premier Room",
+      "availableRooms": 18,
+      "contactEmail": "wildflower@oberoihotels.com",
+      "contactPhone": "+91-177-2648585",
+      "website": "https://www.oberoihotels.com"
+    },
+    {
+      "id": "32",
+      "name": "The Oberoi Cecil",
+      "city": "Shimla",
+      "location": "Chaura Maidan",
+      "price": 17500,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800",
+      "description": "Historic luxury hotel in Shimla.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Restaurant",
+        "Gym",
+        "Parking"
+      ],
+      "roomType": "Luxury Room",
+      "availableRooms": 22,
+      "contactEmail": "cecil@oberoihotels.com",
+      "contactPhone": "+91-177-2804848",
+      "website": "https://www.oberoihotels.com"
+    },
+    {
+      "id": "33",
+      "name": "Radisson Hotel Shimla",
+      "city": "Shimla",
+      "location": "Lower Bharari",
+      "price": 9800,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1551776235-dde6d4829808?w=800",
+      "description": "Luxury hotel with valley views.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Restaurant",
+        "Parking",
+        "Spa"
+      ],
+      "roomType": "Superior Room",
+      "availableRooms": 26,
+      "contactEmail": "shimla@radisson.com",
+      "contactPhone": "+91-177-2659012",
+      "website": "https://www.radissonhotels.com"
+    },
+    {
+      "id": "34",
+      "name": "Clarkes Hotel Shimla",
+      "city": "Shimla",
+      "location": "The Mall Road",
+      "price": 9200,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+      "description": "Colonial heritage hotel.",
+      "amenities": [
+        "WiFi",
+        "Restaurant",
+        "Parking",
+        "Room Service",
+        "Garden"
+      ],
+      "roomType": "Deluxe Room",
+      "availableRooms": 20,
+      "contactEmail": "info@clarkeshotel.com",
+      "contactPhone": "+91-177-2651010",
+      "website": "https://www.clarkeshotel.com"
+    },
+    {
+      "id": "35",
+      "name": "Snow Valley Resorts Shimla",
+      "city": "Shimla",
+      "location": "Ghora Chowki",
+      "price": 7800,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800",
+      "description": "Premium mountain resort.",
+      "amenities": [
+        "WiFi",
+        "Parking",
+        "Restaurant",
+        "Mountain View",
+        "Room Service"
+      ],
+      "roomType": "Executive Room",
+      "availableRooms": 24,
+      "contactEmail": "info@snowvalleyresorts.com",
+      "contactPhone": "+91-177-2805000",
+      "website": "https://www.snowvalleyresorts.com"
+    },
+    {
+      "id": "36",
+      "name": "The Leela Palace Bengaluru",
+      "city": "Bengaluru",
+      "location": "Old Airport Road",
+      "price": 19800,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "description": "Luxury palace-style hotel.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Gym",
+        "Restaurant"
+      ],
+      "roomType": "Royal Club",
+      "availableRooms": 20,
+      "contactEmail": "blr@theleela.com",
+      "contactPhone": "+91-80-25211234",
+      "website": "https://www.theleela.com"
+    },
+    {
+      "id": "37",
+      "name": "ITC Gardenia",
+      "city": "Bengaluru",
+      "location": "Residency Road",
+      "price": 12800,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800",
+      "description": "Luxury eco-friendly hotel.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Parking"
+      ],
+      "roomType": "Executive Club",
+      "availableRooms": 28,
+      "contactEmail": "gardenia@itchotels.in",
+      "contactPhone": "+91-80-22119898",
+      "website": "https://www.itchotels.com"
+    },
+    {
+      "id": "38",
+      "name": "Taj West End",
+      "city": "Bengaluru",
+      "location": "Race Course Road",
+      "price": 14500,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8?w=800",
+      "description": "Luxury heritage hotel surrounded by gardens.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Pool",
+        "Restaurant",
+        "Garden"
+      ],
+      "roomType": "Luxury Room",
+      "availableRooms": 18,
+      "contactEmail": "westend@tajhotels.com",
+      "contactPhone": "+91-80-66605660",
+      "website": "https://www.tajhotels.com"
+    },
+    {
+      "id": "39",
+      "name": "JW Marriott Bengaluru",
+      "city": "Bengaluru",
+      "location": "Vittal Mallya Road",
+      "price": 13900,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1570213489059-0aac6626cade?w=800",
+      "description": "Luxury hotel in central Bengaluru.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Gym",
+        "Restaurant"
+      ],
+      "roomType": "Executive Suite",
+      "availableRooms": 24,
+      "contactEmail": "jw.bengaluru@marriott.com",
+      "contactPhone": "+91-80-67189999",
+      "website": "https://www.marriott.com"
+    },
+    {
+      "id": "40",
+      "name": "Shangri-La Bengaluru",
+      "city": "Bengaluru",
+      "location": "Palace Road",
+      "price": 13600,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1455587734955-081b22074882?w=800",
+      "description": "Premium luxury hotel with skyline views.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Pool",
+        "Restaurant",
+        "Bar"
+      ],
+      "roomType": "Horizon Club",
+      "availableRooms": 22,
+      "contactEmail": "blr@shangri-la.com",
+      "contactPhone": "+91-80-45126400",
+      "website": "https://www.shangri-la.com"
+    },
+    {
+      "id": "41",
+      "name": "Taj Falaknuma Palace",
+      "city": "Hyderabad",
+      "location": "Falaknuma",
+      "price": 32500,
+      "rating": 5,
+      "image": "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800",
+      "description": "Luxury palace hotel overlooking Hyderabad.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Butler Service"
+      ],
+      "roomType": "Palace Room",
+      "availableRooms": 16,
+      "contactEmail": "falaknuma@tajhotels.com",
+      "contactPhone": "+91-40-66298585",
+      "website": "https://www.tajhotels.com"
+    },
+    {
+      "id": "42",
+      "name": "ITC Kakatiya",
+      "city": "Hyderabad",
+      "location": "Begumpet",
+      "price": 9200,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "description": "Luxury business hotel.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Pool",
+        "Gym",
+        "Restaurant"
+      ],
+      "roomType": "Executive Club",
+      "availableRooms": 26,
+      "contactEmail": "kakatiya@itchotels.in",
+      "contactPhone": "+91-40-23400132",
+      "website": "https://www.itchotels.com"
+    },
+    {
+      "id": "43",
+      "name": "The Park Hyderabad",
+      "city": "Hyderabad",
+      "location": "Somajiguda",
+      "price": 7800,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800",
+      "description": "Luxury lakeside hotel.",
+      "amenities": [
+        "WiFi",
+        "Restaurant",
+        "Pool",
+        "Spa",
+        "Parking"
+      ],
+      "roomType": "Luxury Room",
+      "availableRooms": 20,
+      "contactEmail": "hyderabad@theparkhotels.com",
+      "contactPhone": "+91-40-23456789",
+      "website": "https://www.theparkhotels.com"
+    },
+    {
+      "id": "44",
+      "name": "Novotel Hyderabad HICC",
+      "city": "Hyderabad",
+      "location": "HITEC City",
+      "price": 8100,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800",
+      "description": "Luxury hotel for business travelers.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Gym",
+        "Restaurant",
+        "Parking"
+      ],
+      "roomType": "Superior",
+      "availableRooms": 30,
+      "contactEmail": "novotel@accor.com",
+      "contactPhone": "+91-40-66824422",
+      "website": "https://all.accor.com"
+    },
+    {
+      "id": "45",
+      "name": "Trident Hyderabad",
+      "city": "Hyderabad",
+      "location": "HITEC City",
+      "price": 9800,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+      "description": "Premium five-star hotel.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Bar"
+      ],
+      "roomType": "Deluxe",
+      "availableRooms": 22,
+      "contactEmail": "hyderabad@tridenthotels.com",
+      "contactPhone": "+91-40-66232323",
+      "website": "https://www.tridenthotels.com"
+    },
+    {
+      "id": "46",
+      "name": "ITC Grand Chola",
+      "city": "Chennai",
+      "location": "Guindy",
+      "price": 14200,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800",
+      "description": "Iconic luxury hotel in Chennai.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Gym"
+      ],
+      "roomType": "Executive Club",
+      "availableRooms": 28,
+      "contactEmail": "grandchola@itchotels.in",
+      "contactPhone": "+91-44-22200000",
+      "website": "https://www.itchotels.com"
+    },
+    {
+      "id": "47",
+      "name": "The Leela Palace Chennai",
+      "city": "Chennai",
+      "location": "MRC Nagar",
+      "price": 16500,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800",
+      "description": "Luxury seafront hotel.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Beach View"
+      ],
+      "roomType": "Royal Club",
+      "availableRooms": 18,
+      "contactEmail": "chennai@theleela.com",
+      "contactPhone": "+91-44-33661234",
+      "website": "https://www.theleela.com"
+    },
+    {
+      "id": "48",
+      "name": "Taj Coromandel",
+      "city": "Chennai",
+      "location": "Nungambakkam",
+      "price": 12800,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1455587734955-081b22074882?w=800",
+      "description": "Luxury hotel with elegant interiors.",
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Restaurant",
+        "Pool",
+        "Parking"
+      ],
+      "roomType": "Luxury Room",
+      "availableRooms": 24,
+      "contactEmail": "coromandel@tajhotels.com",
+      "contactPhone": "+91-44-66002827",
+      "website": "https://www.tajhotels.com"
+    },
+    {
+      "id": "49",
+      "name": "Hyatt Regency Chennai",
+      "city": "Chennai",
+      "location": "Teynampet",
+      "price": 11200,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "description": "Premium business hotel.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Gym"
+      ],
+      "roomType": "Deluxe",
+      "availableRooms": 20,
+      "contactEmail": "chennai@hyatt.com",
+      "contactPhone": "+91-44-61001234",
+      "website": "https://www.hyatt.com"
+    },
+    {
+      "id": "50",
+      "name": "Radisson Blu Hotel Chennai",
+      "city": "Chennai",
+      "location": "GST Road",
+      "price": 9400,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8?w=800",
+      "description": "Luxury airport hotel.",
+      "amenities": [
+        "WiFi",
+        "Restaurant",
+        "Pool",
+        "Spa",
+        "Parking"
+      ],
+      "roomType": "Business Class",
+      "availableRooms": 25,
+      "contactEmail": "chennai@radisson.com",
+      "contactPhone": "+91-44-22310101",
+      "website": "https://www.radissonhotels.com"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "1",
+      "hotelId": 1,
+      "roomType": "Deluxe Room",
+      "price": 42000,
+      "capacity": 2,
+      "beds": "1 King Bed",
+      "available": true
+    },
+    {
+      "id": "2",
+      "hotelId": 1,
+      "roomType": "Luxury Suite",
+      "price": 55000,
+      "capacity": 4,
+      "beds": "2 King Beds",
+      "available": true
+    },
+    {
+      "id": "3",
+      "hotelId": 2,
+      "roomType": "Executive Room",
+      "price": 8500,
+      "capacity": 2,
+      "beds": "1 King Bed",
+      "available": true
+    },
+    {
+      "id": "4",
+      "hotelId": 2,
+      "roomType": "Executive Suite",
+      "price": 11500,
+      "capacity": 4,
+      "beds": "2 Queen Beds",
+      "available": true
+    },
+    {
+      "id": "5",
+      "hotelId": 3,
+      "roomType": "Deluxe Room",
+      "price": 7600,
+      "capacity": 2,
+      "beds": "1 King Bed",
+      "available": true
+    },
+    {
+      "id": "6",
+      "hotelId": 3,
+      "roomType": "Suite",
+      "price": 9800,
+      "capacity": 4,
+      "beds": "2 Queen Beds",
+      "available": true
+    },
+    {
+      "id": "7",
+      "hotelId": 4,
+      "roomType": "Garden View",
+      "price": 6800,
+      "capacity": 2,
+      "beds": "1 King Bed",
+      "available": true
+    },
+    {
+      "id": "8",
+      "hotelId": 4,
+      "roomType": "Luxury Suite",
+      "price": 9300,
+      "capacity": 4,
+      "beds": "2 King Beds",
+      "available": true
+    },
+    {
+      "id": "9",
+      "hotelId": 5,
+      "roomType": "Standard Room",
+      "price": 5200,
+      "capacity": 2,
+      "beds": "1 Queen Bed",
+      "available": true
+    },
+    {
+      "id": "10",
+      "hotelId": 5,
+      "roomType": "Family Suite",
+      "price": 8200,
+      "capacity": 4,
+      "beds": "2 Queen Beds",
+      "available": true
+    },
+    {
+      "id": "11",
+      "hotelId": 6,
+      "roomType": "Luxury Palace Room",
+      "price": 48000,
+      "capacity": 2,
+      "beds": "1 King Bed",
+      "available": true
+    },
+    {
+      "id": "12",
+      "hotelId": 6,
+      "roomType": "Royal Suite",
+      "price": 62000,
+      "capacity": 4,
+      "beds": "2 King Beds",
+      "available": true
+    },
+    {
+      "id": "13",
+      "hotelId": 7,
+      "roomType": "Premier Room",
+      "price": 52000,
+      "capacity": 2,
+      "beds": "1 King Bed",
+      "available": true
+    },
+    {
+      "id": "14",
+      "hotelId": 7,
+      "roomType": "Luxury Suite",
+      "price": 69000,
+      "capacity": 4,
+      "beds": "2 King Beds",
+      "available": true
+    },
+    {
+      "id": "15",
+      "hotelId": 8,
+      "roomType": "Deluxe Room",
+      "price": 7100,
+      "capacity": 2,
+      "beds": "1 King Bed",
+      "available": true
+    },
+    {
+      "id": "16",
+      "hotelId": 8,
+      "roomType": "Suite",
+      "price": 9800,
+      "capacity": 4,
+      "beds": "2 Queen Beds",
+      "available": true
+    },
+    {
+      "id": "17",
+      "hotelId": 9,
+      "roomType": "Superior Room",
+      "price": 9300,
+      "capacity": 2,
+      "beds": "1 King Bed",
+      "available": true
+    },
+    {
+      "id": "18",
+      "hotelId": 9,
+      "roomType": "Luxury Suite",
+      "price": 12800,
+      "capacity": 4,
+      "beds": "2 King Beds",
+      "available": true
+    },
+    {
+      "id": "19",
+      "hotelId": 10,
+      "roomType": "Deluxe Room",
+      "price": 9800,
+      "capacity": 2,
+      "beds": "1 King Bed",
+      "available": true
+    },
+    {
+      "id": "20",
+      "hotelId": 10,
+      "roomType": "Premium Suite",
+      "price": 13500,
+      "capacity": 4,
+      "beds": "2 King Beds",
+      "available": true
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "firstName": "Rahul",
+      "lastName": "Sharma",
+      "email": "rahul.sharma@gmail.com",
+      "password": "rahul123",
+      "phone": "9876543210",
+      "city": "Jaipur",
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "firstName": "Priya",
+      "lastName": "Verma",
+      "email": "priya.verma@gmail.com",
+      "password": "priya123",
+      "phone": "9876543211",
+      "city": "Delhi",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "firstName": "Amit",
+      "lastName": "Singh",
+      "email": "amit.singh@gmail.com",
+      "password": "amit123",
+      "phone": "9876543212",
+      "city": "Mumbai",
+      "role": "user"
+    },
+    {
+      "id": "4",
+      "firstName": "Sneha",
+      "lastName": "Patel",
+      "email": "sneha.patel@gmail.com",
+      "password": "sneha123",
+      "phone": "9876543213",
+      "city": "Goa",
+      "role": "user"
+    },
+    {
+      "id": "5",
+      "firstName": "Rohan",
+      "lastName": "Mehta",
+      "email": "rohan.mehta@gmail.com",
+      "password": "rohan123",
+      "phone": "9876543214",
+      "city": "Udaipur",
+      "role": "user"
+    },
+    {
+      "id": "6",
+      "firstName": "Neha",
+      "lastName": "Joshi",
+      "email": "neha.joshi@gmail.com",
+      "password": "neha123",
+      "phone": "9876543215",
+      "city": "Shimla",
+      "role": "user"
+    },
+    {
+      "id": "7",
+      "firstName": "Arjun",
+      "lastName": "Kapoor",
+      "email": "arjun.kapoor@gmail.com",
+      "password": "arjun123",
+      "phone": "9876543216",
+      "city": "Manali",
+      "role": "user"
+    },
+    {
+      "id": "8",
+      "firstName": "Karan",
+      "lastName": "Malhotra",
+      "email": "karan@gmail.com",
+      "password": "karan123",
+      "phone": "9876543217",
+      "city": "Hyderabad",
+      "role": "user"
+    },
+    {
+      "id": "9",
+      "firstName": "Anjali",
+      "lastName": "Gupta",
+      "email": "anjali@gmail.com",
+      "password": "anjali123",
+      "phone": "9876543218",
+      "city": "Bengaluru",
+      "role": "user"
+    },
+    {
+      "id": "10",
+      "firstName": "Admin",
+      "lastName": "RoyalStay",
+      "email": "admin@royalstay.com",
+      "password": "admin123",
+      "phone": "9999999999",
+      "city": "Jaipur",
+      "role": "admin"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "userId": 1,
+      "hotelId": 1,
+      "hotelName": "Rambagh Palace",
+      "checkIn": "2026-08-10",
+      "checkOut": "2026-08-12",
+      "guests": 2,
+      "rooms": 1,
+      "totalAmount": 84000,
+      "status": "Confirmed"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "hotelId": 7,
+      "hotelName": "The Oberoi Udaivilas",
+      "checkIn": "2026-08-15",
+      "checkOut": "2026-08-17",
+      "guests": 2,
+      "rooms": 1,
+      "totalAmount": 104000,
+      "status": "Confirmed"
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "hotelId": 16,
+      "hotelName": "The Taj Mahal Palace Mumbai",
+      "checkIn": "2026-09-02",
+      "checkOut": "2026-09-05",
+      "guests": 3,
+      "rooms": 2,
+      "totalAmount": 73500,
+      "status": "Confirmed"
+    },
+    {
+      "id": "4",
+      "userId": 4,
+      "hotelId": 23,
+      "hotelName": "W Goa",
+      "checkIn": "2026-09-10",
+      "checkOut": "2026-09-13",
+      "guests": 2,
+      "rooms": 1,
+      "totalAmount": 57600,
+      "status": "Confirmed"
+    },
+    {
+      "id": "5",
+      "userId": 5,
+      "hotelId": 31,
+      "hotelName": "Wildflower Hall",
+      "checkIn": "2026-09-18",
+      "checkOut": "2026-09-20",
+      "guests": 2,
+      "rooms": 1,
+      "totalAmount": 57000,
+      "status": "Pending"
+    },
+    {
+      "id": "6",
+      "userId": 6,
+      "hotelId": 41,
+      "hotelName": "Taj Falaknuma Palace",
+      "checkIn": "2026-10-05",
+      "checkOut": "2026-10-07",
+      "guests": 2,
+      "rooms": 1,
+      "totalAmount": 65000,
+      "status": "Confirmed"
+    },
+    {
+      "id": "7",
+      "userId": 7,
+      "hotelId": 46,
+      "hotelName": "ITC Grand Chola",
+      "checkIn": "2026-10-12",
+      "checkOut": "2026-10-15",
+      "guests": 4,
+      "rooms": 2,
+      "totalAmount": 85200,
+      "status": "Confirmed"
+    },
+    {
+      "id": "8",
+      "userId": 8,
+      "hotelId": 11,
+      "hotelName": "The Leela Palace New Delhi",
+      "checkIn": "2026-10-22",
+      "checkOut": "2026-10-25",
+      "guests": 2,
+      "rooms": 1,
+      "totalAmount": 55500,
+      "status": "Confirmed"
+    },
+    {
+      "id": "9",
+      "userId": 9,
+      "hotelId": 38,
+      "hotelName": "Taj West End",
+      "checkIn": "2026-11-02",
+      "checkOut": "2026-11-04",
+      "guests": 2,
+      "rooms": 1,
+      "totalAmount": 29000,
+      "status": "Pending"
+    },
+    {
+      "id": "10",
+      "userId": 10,
+      "hotelId": 21,
+      "hotelName": "Taj Fort Aguada",
+      "checkIn": "2026-11-10",
+      "checkOut": "2026-11-13",
+      "guests": 2,
+      "rooms": 1,
+      "totalAmount": 55500,
+      "status": "Confirmed"
+    },
+    {
+      "userId": 1,
+      "hotelId": "1",
+      "hotelName": "Rambagh Palace",
+      "city": "Jaipur",
+      "hotelImage": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "customerName": "manisha longwani",
+      "email": "workalongmanisha@gmail.com",
+      "phone": "22222222",
+      "checkIn": "0011-11-11",
+      "checkOut": "0002-02-22",
+      "guests": 2,
+      "rooms": 2,
+      "specialRequest": "q",
+      "totalAmount": 84000,
+      "bookingDate": "2026-07-12T17:58:59.751Z",
+      "status": "Confirmed",
+      "id": "afx0M8ZO5SY"
+    },
+    {
+      "userId": 1,
+      "hotelId": "8",
+      "hotelName": "Trident Udaipur",
+      "city": "Udaipur",
+      "hotelImage": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800",
+      "customerName": "manisha longwani",
+      "email": "workalongmanisha@gmail.com",
+      "phone": "22222222",
+      "checkIn": "0011-11-11",
+      "checkOut": "0011-01-11",
+      "guests": 11,
+      "rooms": 1,
+      "specialRequest": "1",
+      "totalAmount": 7100,
+      "bookingDate": "2026-07-12T18:08:11.744Z",
+      "status": "Confirmed",
+      "id": "rHT-hRmETYs"
+    }
+  ],
+  "payments": [
+    {
+      "id": "1",
+      "bookingId": 1,
+      "method": "UPI",
+      "amount": 84000,
+      "status": "Paid"
+    },
+    {
+      "id": "2",
+      "bookingId": 2,
+      "method": "Credit Card",
+      "amount": 104000,
+      "status": "Paid"
+    },
+    {
+      "id": "3",
+      "bookingId": 3,
+      "method": "Debit Card",
+      "amount": 73500,
+      "status": "Paid"
+    },
+    {
+      "id": "4",
+      "bookingId": 4,
+      "method": "Net Banking",
+      "amount": 57600,
+      "status": "Paid"
+    },
+    {
+      "id": "5",
+      "bookingId": 5,
+      "method": "UPI",
+      "amount": 57000,
+      "status": "Pending"
+    },
+    {
+      "id": "6",
+      "bookingId": 6,
+      "method": "Credit Card",
+      "amount": 65000,
+      "status": "Paid"
+    },
+    {
+      "id": "7",
+      "bookingId": 7,
+      "method": "UPI",
+      "amount": 85200,
+      "status": "Paid"
+    },
+    {
+      "id": "8",
+      "bookingId": 8,
+      "method": "Debit Card",
+      "amount": 55500,
+      "status": "Paid"
+    },
+    {
+      "id": "9",
+      "bookingId": 9,
+      "method": "Cash",
+      "amount": 29000,
+      "status": "Pending"
+    },
+    {
+      "id": "10",
+      "bookingId": 10,
+      "method": "Credit Card",
+      "amount": 55500,
+      "status": "Paid"
+    }
+  ],
+  "offers": [
+    {
+      "id": "1",
+      "title": "Summer Sale",
+      "discount": "25%",
+      "code": "SUMMER25",
+      "validTill": "2026-12-31"
+    },
+    {
+      "id": "2",
+      "title": "Weekend Escape",
+      "discount": "15%",
+      "code": "WEEKEND15",
+      "validTill": "2026-12-31"
+    },
+    {
+      "id": "3",
+      "title": "Family Package",
+      "discount": "20%",
+      "code": "FAMILY20",
+      "validTill": "2026-12-31"
+    },
+    {
+      "id": "4",
+      "title": "Honeymoon Special",
+      "discount": "30%",
+      "code": "LOVE30",
+      "validTill": "2026-12-31"
+    },
+    {
+      "id": "5",
+      "title": "Early Bird",
+      "discount": "18%",
+      "code": "EARLY18",
+      "validTill": "2026-12-31"
+    }
+  ],
+  "cities": [
+    {
+      "id": "1",
+      "name": "Jaipur",
+      "state": "Rajasthan"
+    },
+    {
+      "id": "2",
+      "name": "Udaipur",
+      "state": "Rajasthan"
+    },
+    {
+      "id": "3",
+      "name": "Delhi",
+      "state": "Delhi"
+    },
+    {
+      "id": "4",
+      "name": "Mumbai",
+      "state": "Maharashtra"
+    },
+    {
+      "id": "5",
+      "name": "Goa",
+      "state": "Goa"
+    },
+    {
+      "id": "6",
+      "name": "Manali",
+      "state": "Himachal Pradesh"
+    },
+    {
+      "id": "7",
+      "name": "Shimla",
+      "state": "Himachal Pradesh"
+    },
+    {
+      "id": "8",
+      "name": "Bengaluru",
+      "state": "Karnataka"
+    },
+    {
+      "id": "9",
+      "name": "Hyderabad",
+      "state": "Telangana"
+    },
+    {
+      "id": "10",
+      "name": "Chennai",
+      "state": "Tamil Nadu"
+    }
+  ],
+  "amenities": [
+    {
+      "id": "1",
+      "name": "Free WiFi"
+    },
+    {
+      "id": "2",
+      "name": "Swimming Pool"
+    },
+    {
+      "id": "3",
+      "name": "Spa"
+    },
+    {
+      "id": "4",
+      "name": "Gym"
+    },
+    {
+      "id": "5",
+      "name": "Restaurant"
+    },
+    {
+      "id": "6",
+      "name": "Parking"
+    },
+    {
+      "id": "7",
+      "name": "Room Service"
+    },
+    {
+      "id": "8",
+      "name": "Bar"
+    },
+    {
+      "id": "9",
+      "name": "Breakfast"
+    },
+    {
+      "id": "10",
+      "name": "Airport Shuttle"
+    },
+    {
+      "id": "11",
+      "name": "Garden"
+    },
+    {
+      "id": "12",
+      "name": "Kids Play Area"
+    },
+    {
+      "id": "13",
+      "name": "Laundry"
+    },
+    {
+      "id": "14",
+      "name": "Air Conditioning"
+    },
+    {
+      "id": "15",
+      "name": "Conference Hall"
+    },
+    {
+      "id": "16",
+      "name": "Beach Access"
+    },
+    {
+      "id": "17",
+      "name": "Mountain View"
+    },
+    {
+      "id": "18",
+      "name": "Lake View"
+    },
+    {
+      "id": "19",
+      "name": "Pet Friendly"
+    },
+    {
+      "id": "20",
+      "name": "24x7 Reception"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "hotelId": 1,
+      "user": "Rahul Sharma",
+      "rating": 5,
+      "comment": "Excellent stay with amazing hospitality."
+    },
+    {
+      "id": "2",
+      "hotelId": 7,
+      "user": "Priya Verma",
+      "rating": 5,
+      "comment": "Beautiful rooms and great lake view."
+    },
+    {
+      "id": "3",
+      "hotelId": 16,
+      "user": "Amit Singh",
+      "rating": 4,
+      "comment": "Luxury experience and delicious food."
+    },
+    {
+      "id": "4",
+      "hotelId": 21,
+      "user": "Sneha Patel",
+      "rating": 5,
+      "comment": "Best beach resort in Goa."
+    },
+    {
+      "id": "5",
+      "hotelId": 31,
+      "user": "Rohan Mehta",
+      "rating": 5,
+      "comment": "Amazing mountain views and peaceful stay."
+    },
+    {
+      "id": "6",
+      "hotelId": 41,
+      "user": "Neha Joshi",
+      "rating": 5,
+      "comment": "Royal experience with premium service."
+    },
+    {
+      "id": "7",
+      "hotelId": 46,
+      "user": "Karan Malhotra",
+      "rating": 4,
+      "comment": "Excellent rooms and great food."
+    },
+    {
+      "id": "8",
+      "hotelId": 50,
+      "user": "Anjali Gupta",
+      "rating": 5,
+      "comment": "Highly recommended for family vacations."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+,
+"bestTime":[
+  {
+    "city": "Jaipur",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200",
+    "months": [
+      { "month": "January", "price": "₹8,500 - ₹11,000" },
+      { "month": "February", "price": "₹9,000 - ₹12,500" },
+      { "month": "March", "price": "₹8,000 - ₹11,500" },
+      { "month": "April", "price": "₹7,500 - ₹10,500" },
+      { "month": "May", "price": "₹7,000 - ₹10,000" },
+      { "month": "June", "price": "₹7,500 - ₹10,500" },
+      { "month": "July", "price": "₹8,000 - ₹11,000" },
+      { "month": "August", "price": "₹8,500 - ₹11,500" },
+      { "month": "September", "price": "₹7,500 - ₹10,000" },
+      { "month": "October", "price": "₹10,000 - ₹14,000" },
+      { "month": "November", "price": "₹11,500 - ₹16,000" },
+      { "month": "December", "price": "₹13,000 - ₹18,000" }
+    ]
+  },
+
+  {
+    "city": "Udaipur",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200",
+    "months": [
+      { "month": "January", "price": "₹9,500 - ₹13,000" },
+      { "month": "February", "price": "₹10,000 - ₹14,000" },
+      { "month": "March", "price": "₹9,000 - ₹13,500" },
+      { "month": "April", "price": "₹8,500 - ₹12,500" },
+      { "month": "May", "price": "₹8,000 - ₹12,000" },
+      { "month": "June", "price": "₹8,500 - ₹12,500" },
+      { "month": "July", "price": "₹9,000 - ₹13,000" },
+      { "month": "August", "price": "₹9,500 - ₹13,500" },
+      { "month": "September", "price": "₹8,500 - ₹12,000" },
+      { "month": "October", "price": "₹11,000 - ₹15,000" },
+      { "month": "November", "price": "₹12,500 - ₹17,000" },
+      { "month": "December", "price": "₹14,000 - ₹20,000" }
+    ]
+  },
+
+  {
+    "city": "Delhi",
+    "image": "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=1200",
+    "months": [
+      { "month": "January", "price": "₹7,500 - ₹10,500" },
+      { "month": "February", "price": "₹8,000 - ₹11,000" },
+      { "month": "March", "price": "₹8,500 - ₹12,000" },
+      { "month": "April", "price": "₹9,000 - ₹12,500" },
+      { "month": "May", "price": "₹9,500 - ₹13,000" },
+      { "month": "June", "price": "₹9,000 - ₹12,500" },
+      { "month": "July", "price": "₹8,500 - ₹12,000" },
+      { "month": "August", "price": "₹8,000 - ₹11,500" },
+      { "month": "September", "price": "₹8,500 - ₹12,000" },
+      { "month": "October", "price": "₹10,000 - ₹14,000" },
+      { "month": "November", "price": "₹11,000 - ₹15,500" },
+      { "month": "December", "price": "₹12,000 - ₹17,000" }
+    ]
+  },
+
+  {
+    "city": "Mumbai",
+    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200",
+    "months": [
+      { "month": "January", "price": "₹10,000 - ₹14,000" },
+      { "month": "February", "price": "₹10,500 - ₹15,000" },
+      { "month": "March", "price": "₹11,000 - ₹16,000" },
+      { "month": "April", "price": "₹11,500 - ₹16,500" },
+      { "month": "May", "price": "₹12,000 - ₹17,000" },
+      { "month": "June", "price": "₹11,000 - ₹16,000" },
+      { "month": "July", "price": "₹10,500 - ₹15,500" },
+      { "month": "August", "price": "₹10,000 - ₹15,000" },
+      { "month": "September", "price": "₹10,500 - ₹15,500" },
+      { "month": "October", "price": "₹12,500 - ₹18,000" },
+      { "month": "November", "price": "₹13,500 - ₹19,000" },
+      { "month": "December", "price": "₹15,000 - ₹22,000" }
+    ]
+  }
+,
+  {
+    "city": "Goa",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200",
+    "months": [
+      { "month": "January", "price": "₹12,000 - ₹18,000" },
+      { "month": "February", "price": "₹11,500 - ₹17,000" },
+      { "month": "March", "price": "₹10,500 - ₹16,000" },
+      { "month": "April", "price": "₹9,500 - ₹15,000" },
+      { "month": "May", "price": "₹9,000 - ₹14,000" },
+      { "month": "June", "price": "₹8,500 - ₹13,000" },
+      { "month": "July", "price": "₹8,000 - ₹12,500" },
+      { "month": "August", "price": "₹8,500 - ₹13,000" },
+      { "month": "September", "price": "₹9,000 - ₹13,500" },
+      { "month": "October", "price": "₹11,500 - ₹17,000" },
+      { "month": "November", "price": "₹13,000 - ₹20,000" },
+      { "month": "December", "price": "₹16,000 - ₹25,000" }
+  ]  
+  
+  },
+{
+  "city": "Manali",
+  "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200",
+  "months": [
+    { "month": "January", "price": "₹9,500 - ₹14,000" },
+    { "month": "February", "price": "₹10,000 - ₹15,000" },
+    { "month": "March", "price": "₹8,500 - ₹13,000" },
+    { "month": "April", "price": "₹8,000 - ₹12,500" },
+    { "month": "May", "price": "₹9,000 - ₹14,500" },
+    { "month": "June", "price": "₹11,000 - ₹17,000" },
+    { "month": "July", "price": "₹8,500 - ₹13,500" },
+    { "month": "August", "price": "₹8,000 - ₹12,500" },
+    { "month": "September", "price": "₹7,500 - ₹12,000" },
+    { "month": "October", "price": "₹9,500 - ₹14,500" },
+    { "month": "November", "price": "₹10,500 - ₹16,000" },
+    { "month": "December", "price": "₹13,000 - ₹20,000" }
+  ]
+},
+{
+  "city": "Shimla",
+  "image": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=1200",
+  "months": [
+    { "month": "January", "price": "₹8,500 - ₹13,000" },
+    { "month": "February", "price": "₹9,000 - ₹14,000" },
+    { "month": "March", "price": "₹8,000 - ₹12,500" },
+    { "month": "April", "price": "₹7,500 - ₹12,000" },
+    { "month": "May", "price": "₹9,000 - ₹14,500" },
+    { "month": "June", "price": "₹10,500 - ₹16,500" },
+    { "month": "July", "price": "₹8,500 - ₹13,500" },
+    { "month": "August", "price": "₹8,000 - ₹13,000" },
+    { "month": "September", "price": "₹7,500 - ₹12,000" },
+    { "month": "October", "price": "₹9,000 - ₹14,000" },
+    { "month": "November", "price": "₹10,000 - ₹15,500" },
+    { "month": "December", "price": "₹12,500 - ₹19,000" }
+  ]
+},
+{
+  "city": "Bengaluru",
+  "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200",
+  "months": [
+    { "month": "January", "price": "₹7,500 - ₹11,000" },
+    { "month": "February", "price": "₹8,000 - ₹11,500" },
+    { "month": "March", "price": "₹8,500 - ₹12,000" },
+    { "month": "April", "price": "₹9,000 - ₹13,000" },
+    { "month": "May", "price": "₹9,500 - ₹13,500" },
+    { "month": "June", "price": "₹9,000 - ₹13,000" },
+    { "month": "July", "price": "₹8,500 - ₹12,500" },
+    { "month": "August", "price": "₹8,000 - ₹12,000" },
+    { "month": "September", "price": "₹8,500 - ₹12,500" },
+    { "month": "October", "price": "₹9,500 - ₹14,000" },
+    { "month": "November", "price": "₹10,500 - ₹15,000" },
+    { "month": "December", "price": "₹11,500 - ₹16,500" }
+  ]
+},
+{
+  "city": "Hyderabad",
+  "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200",
+  "months": [
+    { "month": "January", "price": "₹8,000 - ₹12,000" },
+    { "month": "February", "price": "₹8,500 - ₹12,500" },
+    { "month": "March", "price": "₹9,000 - ₹13,000" },
+    { "month": "April", "price": "₹9,500 - ₹13,500" },
+    { "month": "May", "price": "₹10,000 - ₹14,000" },
+    { "month": "June", "price": "₹9,500 - ₹13,500" },
+    { "month": "July", "price": "₹9,000 - ₹13,000" },
+    { "month": "August", "price": "₹8,500 - ₹12,500" },
+    { "month": "September", "price": "₹9,000 - ₹13,000" },
+    { "month": "October", "price": "₹10,000 - ₹14,500" },
+    { "month": "November", "price": "₹11,000 - ₹15,500" },
+    { "month": "December", "price": "₹12,500 - ₹17,500" }
+  ]
+},
+{
+  "city": "Chennai",
+  "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200",
+  "months": [
+    { "month": "January", "price": "₹7,500 - ₹11,500" },
+    { "month": "February", "price": "₹8,000 - ₹12,000" },
+    { "month": "March", "price": "₹8,500 - ₹12,500" },
+    { "month": "April", "price": "₹9,000 - ₹13,000" },
+    { "month": "May", "price": "₹9,500 - ₹13,500" },
+    { "month": "June", "price": "₹9,000 - ₹13,000" },
+    { "month": "July", "price": "₹8,500 - ₹12,500" },
+    { "month": "August", "price": "₹8,000 - ₹12,000" },
+    { "month": "September", "price": "₹8,500 - ₹12,500" },
+    { "month": "October", "price": "₹9,500 - ₹14,000" },
+    { "month": "November", "price": "₹10,500 - ₹15,000" },
+    { "month": "December", "price": "₹11,500 - ₹16,500" }
+  ]
+}]}

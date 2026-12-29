@@ -1,0 +1,106 @@
+.about{
+    padding:80px 8%;
+    background:#f5f7fb;
+}
+
+.aboutHero{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.aboutHero h1{
+    font-size:48px;
+    color:#1E3A8A;
+}
+
+.aboutHero p{
+    color:#666;
+    margin-top:15px;
+    font-size:18px;
+}
+
+.aboutContainer{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+    margin-bottom:80px;
+}
+
+.aboutImage img{
+    width:100%;
+    border-radius:20px;
+    height:500px;
+    object-fit:cover;
+}
+
+.aboutContent h2{
+    font-size:38px;
+    color:#1E3A8A;
+    margin-bottom:20px;
+}
+
+.aboutContent p{
+    line-height:1.8;
+    color:#555;
+    margin-bottom:20px;
+    font-size:17px;
+}
+
+.aboutContent button{
+    padding:15px 30px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    margin-bottom:80px;
+}
+
+.statCard{
+    background:white;
+    text-align:center;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.statCard h2{
+    color:#2563eb;
+    font-size:40px;
+}
+
+.serviceGrid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.serviceCard{
+    background:white;
+    padding:35px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.serviceCard:hover{
+    transform:translateY(-8px);
+}
+
+.serviceCard h3{
+    margin:20px 0 10px;
+    color:#1E3A8A;
+}
+
+.serviceCard p{
+    color:#666;
+}
