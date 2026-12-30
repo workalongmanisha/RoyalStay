@@ -41,4 +41,4 @@ const hotelSchema = new mongoose.Schema(
   }
 );
 
-module.exports = mongoose.model("Hotel", hotelSchema);
+module.exports = mongoose.model("Hotel", hotelSchema, "Hotel");
