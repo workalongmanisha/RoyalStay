@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { getHotels } from "../../services/hotelservice";
+import { getHotels } from "../../services/hotelService.js";
 import "./HotDeals.css";
 
 function HotDeals() {

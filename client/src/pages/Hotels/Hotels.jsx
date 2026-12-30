@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { getHotels } from "../../services/hotelservice.js";
+import { getHotels } from "../../services/hotelService.js";
 import "./Hotels.css";
 
 function Hotels() {
