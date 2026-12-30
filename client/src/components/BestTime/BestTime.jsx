@@ -61,7 +61,7 @@ function BestTime() {
 
             <h3>{currentCity.city}</h3>
 
-            {currentCity.months.map((month, index) => (
+          {(currentCity.months || []).map((month, index) => (
               <div className="monthRow" key={index}>
                 <span>{month.month}</span>
                 <strong>{month.price}</strong>
