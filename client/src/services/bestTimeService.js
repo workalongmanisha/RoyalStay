@@ -1,6 +1,6 @@
  import axios from "axios";
 
- const API = "http://localhost:5000/api/bestTime";
+ const API = "https://royalstay-backend-bgnz.onrender.com/api/hotels";
 
 export const getBestTime = async () => {
   const response = await axios.get(API);

@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:5000/api/bookings";
+const API = "https://royalstay-backend-bgnz.onrender.com/api/hotels";
 
 export const getBookings = async () => {
   const response = await axios.get(API);
