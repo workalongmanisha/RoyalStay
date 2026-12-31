@@ -1,6 +1,7 @@
+
 import axios from "axios";
 
-const API = "https://royalstay-backend-bgnz.onrender.com/api/hotels";
+const API = "https://royalstay-backend-bgnz.onrender.com/api/bookings";
 
 export const getBookings = async () => {
   const response = await axios.get(API);
