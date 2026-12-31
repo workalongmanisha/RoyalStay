@@ -1,77 +1,160 @@
-.cityTabs{
-    background:#fff;
-    margin-bottom:20px;
+
+.bestTime {
+  padding: 70px 8%;
+  background: #f7f9fc;
 }
 
-.cityTabs button{
-    flex:1;
-    min-width:0;
-    padding:12px 8px;
-    border:none;
-    border-radius:0;
-    background:transparent;
-    color:#333;
-    font-size:13px;
-    font-weight:600;
-    cursor:pointer;
-    border-bottom:3px solid transparent;
-    transition:.3s;
+.bestTime .heading h2 {
+  text-align: center;
+  font-size: clamp(28px, 4vw, 44px);
+  color: #1e3a8a;
+  margin-bottom: 35px;
+  font-weight: 700;
 }
 
-.cityTabs button:hover{
-    color:#2563eb;
+/* City buttons */
+.bestTime .cityTabs {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 12px !important;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 25px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 12px;
 }
 
-.cityTabs button.active{
-    color:#2563eb;
-    background:transparent;
-    border-bottom:3px solid #2563eb;
-}
-.bestTime{
-    padding:80px 8%;
-    background:#f7f9fc;
-}
-.bestTime h2{
-    text-align:center;
-    font-size:48px;
-    color:#1E3A8A;
-    margin-bottom:40px;
-    font-weight:700;
-}
-.bestTimeCard{
-    display:grid;
-    grid-template-columns:45% 55%;
-    background:#fff;
-    border-radius:18px;
-    overflow:hidden;
-    box-shadow:0 8px 25px rgba(0,0,0,.08);
-}
-.leftImage img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-} 
-
-.rightData{
-    height:360px;
-    overflow-y:auto;
+.bestTime .cityTabs button {
+  position: static !important;
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 85px;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 11px 16px !important;
+  border: none !important;
+  border-bottom: 3px solid transparent !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #333 !important;
+  font-size: 14px !important;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  cursor: pointer;
+  transform: none !important;
 }
 
-.monthRow{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:18px 24px;
-    border-bottom:1px solid #ececec;
-    cursor:pointer;
-    transition:.25s;
+.bestTime .cityTabs button.active {
+  color: #2563eb !important;
+  border-bottom-color: #2563eb !important;
 }
 
-.monthRow:hover{
-    background:#f6f8fb;
+/* Hotel price card */
+.bestTime .bestTimeCard {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  min-height: 360px;
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
 }
 
-.monthRow strong{
-    color:#111;
-    font-weight:700;
+.bestTime .leftImage {
+  min-height: 360px;
+}
+
+.bestTime .leftImage img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+}
+
+.bestTime .rightData {
+  display: block;
+  max-height: 360px;
+  overflow-y: auto;
+  background: #fff;
+  color: #333;
+}
+
+.bestTime .rightData h3 {
+  margin: 15px 22px;
+  color: #1e3a8a;
+  font-size: 24px;
+}
+
+.bestTime .monthRow {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px 22px;
+  border-bottom: 1px solid #ececec;
+  background: #fff;
+  color: #333 !important;
+  font-size: 15px;
+}
+
+.bestTime .monthRow span {
+  color: #333 !important;
+}
+
+.bestTime .monthRow strong {
+  color: #1e3a8a !important;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.bestTime .bestTimeMessage {
+  text-align: center;
+  color: #555;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .bestTime {
+    padding: 40px 5%;
+  }
+
+  .bestTimeCard {
+    grid-template-columns: 1fr;
+  }
+
+  .bestTime .bestTimeCard {
+    grid-template-columns: 1fr;
+  }
+
+  .bestTime .leftImage,
+  .bestTime .leftImage img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .bestTime .rightData {
+    max-height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bestTime .cityTabs {
+    gap: 6px !important;
+    padding: 10px;
+  }
+
+  .bestTime .cityTabs button {
+    min-width: 0;
+    padding: 9px 11px !important;
+    font-size: 12px !important;
+  }
 }
